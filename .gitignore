@@ -1,0 +1,36 @@
+gitignore# ==========================================
+# Jupyter Notebook Specifics
+# ==========================================
+# Ignore the hidden checkpoint directories created by Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Ignore local runtime configuration profiles
+profile_default/
+IPython/
+
+# Ignore exported notebook formats if you generate them automatically
+*.html
+*.pdf
+
+# ==========================================
+# Virtual Environments (Highly Recommended)
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ==========================================
+# Python Byte-code and Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Local Environment Variables & Secrets
+# ==========================================
+.env
+.secrets
