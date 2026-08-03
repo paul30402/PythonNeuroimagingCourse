@@ -5,5 +5,7 @@ See "Python_fMRI_Course_Notes.ipynb" for more details
 There are 7 Jupyter notebooks in the Notebooks sub-directory:
      nb??_*.ipnyb     - run notebook (with graphics; larger file)
 
-    rik.henson@mrc-cbu.cam.ac.uk, Dec 2024
+Edited by Paul Z. Cheng
 
+For schedule:
+https://docs.google.com/document/d/1NeykdYW9_QYhtxcGlitseBOmIQqTLRhxC9Q2SgF_GKA/edit?usp=sharing
